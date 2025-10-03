@@ -1,14 +1,12 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Food_Template_Blog</title>
     <style>
     
-    .food {
+    .food1 {
       display: inline-flex;
       justify-content: center;
       gap: 20px;
@@ -17,50 +15,63 @@
     }
 
 
-    .items {
+    .items1 {
       width: 250px;
       text-align: center;
     }
 
-    .items img {
+    .items1 img {
       width: 100%;
       height: auto;
+      cursor: pointer;
     }
 
-    .items h3 {
+    .items1 img:hover {border: 0.1px dotted rgb(255, 255, 255);
+
+    }
+
+    .items1 h3 {
       font-size: 18px;
       margin: 15px 0 10px;
     }
 
-    .items p {
+    .items1 p {
       font-size: 14px;
 
     }
-        .xy{
+        .food2{
       display: inline-flex;
       justify-content: center;
       flex-wrap: wrap;
       gap: 20px;
-      padding: 20px;
+      
+      margin-left: 64.6px;
     }
 
 
-    .ab{
+    .items2{
       width: 250px;
       text-align: center;
+      
     }
 
-    .ab img {
+    .items2 img {
       width: 100%;
       height: auto;
+      cursor: pointer;
     }
 
-    .ab h3 {
+
+    .items2 img:hover {border: 0.1px dotted rgb(255, 255, 255);
+
+    }
+
+    .items2 h3 {
       font-size: 18px;
       margin: 15px 0 10px;
     }
 
-    .ab p {
+    .items2 p {
       font-size: 14px;
 
     }
@@ -79,37 +90,48 @@
       padding: 4px 8px;
     
     }
+
+     .ts .uv:hover{
+                background-color: rgb(232, 232, 232);
+     }
     .center-image{
-         display: block;
+      display: block;
       margin: 20px auto; 
       max-width: 500px;
       max-height: 700px;
+      cursor: pointer;
       
     }
-    .tej img{
+  
+    .sunil img{
       display:block;
       padding:2px;
       text-align: center;
+      cursor: pointer;
 
     }
-  .sri{
+  .sunil1{
     display:inline-block;
     margin:3px;
     padding:4px 8px;
+    cursor: pointer;
 
   }
 
-    
-    
+  button:hover{
+                color: white;
+                background-color: rgb(92, 92, 92);
+  }
 
     </style>
+<link rel="icon" href="https://www.w3schools.com/w3images/steak.jpg">
 </head>
 <body>
     <header>
     
     <div style="text-align: center;"><h1>MY FOOD</h1></div>
-    <div class="food">
-        <div class="items">
+    <div class="food1">
+        <div class="items1">
         <img src="https://www.w3schools.com/w3images/sandwich.jpg"alt="The Perfect Sandwich" height="400" width="300">
         <h3><strong>The Perfect Sandwich:</strong> </h3>
         <h3>A Real NYC Classic</h3>
@@ -117,42 +139,42 @@
         <p>praesent tincidunt ipsum lipsum.</p>
         </div>
         
-        <div class="items">
+        <div class="items1">
         <img src="https://www.w3schools.com/w3images/steak.jpg" alt="steak" height="400" width="300">
         <h3>Let Me Tell You About This Steak</h3>
         <p>Once again, some random text to lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum</p>
         </div>  
 
-        <div class="items">
+        <div class="items1">
         <img src="https://www.w3schools.com/w3images/cherries.jpg" alt="cherries" height="400" width="300">
         <h3>Cherries, interrupted</h3>
         <p>Lorem ipsum text praesent tincidunt ipsum lipsum.</p>
         <p>What else?</p>
         </div>
         
-        <div class="items">
+        <div class="items1">
         <img src="https://www.w3schools.com/w3images/wine.jpg" alt="wine" height="400" width="300">
         <h3>Once Again, Robust Wine and Vegetable Pasta</h3>
         <p>Lorem ipsum text praesent tincidunt ipsum lipsum.</p>
         </div>
         
-    <div class="xy">
-        <div class="ab">
+    <div class="food2">
+        <div class="items2">
         <img src="https://www.w3schools.com/w3images/popsicle.jpg" alt="popsicle" height="400" width="300"> 
         <h3> Lorem ipsum text praesent tincidunt ipsum lipsum</h3>
         <p> Salmon For Your Skin</p>
         </div>
-        <div class="ab">
+        <div class="items2">
         <img src="https://www.w3schools.com/w3images/salmon.jpg" alt="salmon" height="400" width="300">
         <h3>All I Need Is a Popsicle</h3>
         <p>Once again, some random text to lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
         </div>
-        <div class="ab">
+        <div class="items2">
         <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Sandwich" height="400" width="300">
         <h3>The Perfect Sandwich, A Real Classic</h3>
         <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
         </div>
-        <div class="ab">
+        <div class="items2">
         <img src="https://www.w3schools.com/w3images/croissant.jpg" alt="croissant" height="400" width="300s">
         <h3> Le French</h3>
         <p>Lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
@@ -164,7 +186,7 @@
         <a class="uv" href="#"><<</a>&nbsp; 
         <a class="uv" href="#">1</a>&nbsp; 
         <a class="uv" href="#">2</a>&nbsp; 
-        <a  class="uv" href="#">3</a>&nbsp; 
+        <a class="uv" href="#">3</a>&nbsp; 
         <a class="uv" href="#">4</a>&nbsp; 
         <a class="uv" href="#">>></a>&nbsp; 
               
@@ -195,7 +217,7 @@ I have a heart of love and an interest of lorem ipsum and mauris neque quam blog
         
 </div>
 <td width="20%" valgin="top">
-<div class="tej">
+<div class="sunil">
 <h4 >BLOG POSTS</h4>
 
 <img style=text-align:center; src="https://www.w3schools.com/w3images/workshop.jpg" alt="blog" height="50" width="50" >
@@ -209,52 +231,14 @@ I have a heart of love and an interest of lorem ipsum and mauris neque quam blog
 </div>
 
 <td width="20%" valgin="top">
-<div class="sri">
+<div class="sunil1">
 <h4 >POPULAR TAGS</h4>
-<button>Travel</button> <button> New York </button><br><button>Dinner </button><button>Salmon <br></button><button>France </button><button>Drinks</button><br><button> Ideas</button><button>Flavors</button><br><button> Cuisine</button><button> Chicken</button><button>Dressing <br></button><button>Fried </button><button>Fish </button><button>Duck</button>
+<button>Travel</button><button> New York </button><br><button>Dinner </button><button>Salmon <br></button><button>France </button><button>Drinks</button><br><button> Ideas</button><button>Flavors</button><br><button> Cuisine</button><button> Chicken</button><button>Dressing <br></button><button>Fried </button><button>Fish </button><button>Duck</button>
 
 </div>
 </td>
 </tr>
 
   </footer>
-<!-- Code injected by live-server -->
-<script>
-	// <![CDATA[  <-- For SVG support
-	if ('WebSocket' in window) {
-		(function () {
-			function refreshCSS() {
-				var sheets = [].slice.call(document.getElementsByTagName("link"));
-				var head = document.getElementsByTagName("head")[0];
-				for (var i = 0; i < sheets.length; ++i) {
-					var elem = sheets[i];
-					var parent = elem.parentElement || head;
-					parent.removeChild(elem);
-					var rel = elem.rel;
-					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
-						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
-						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
-					}
-					parent.appendChild(elem);
-				}
-			}
-			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
-			var address = protocol + window.location.host + window.location.pathname + '/ws';
-			var socket = new WebSocket(address);
-			socket.onmessage = function (msg) {
-				if (msg.data == 'reload') window.location.reload();
-				else if (msg.data == 'refreshcss') refreshCSS();
-			};
-			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
-				console.log('Live reload enabled.');
-				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
-			}
-		})();
-	}
-	else {
-		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
-	}
-	// ]]>
-</script>
 </body>
 </html>
